@@ -47,6 +47,7 @@ app.get("/", (req, res) => {
 async function startServer() {
   try {
     console.log("=== Starting Application ===");
+    console.log(`DATABASE_URL: ${process.env.DATABASE_URL}`);
 
     // Step 1: Create database if not exists
     console.log("\n[1/3] Creating database...");
